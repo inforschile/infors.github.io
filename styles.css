@@ -1,4 +1,4 @@
-/* Estilos compartidos INFORS v2 */
+/* Estilos compartidos INFORS v4 */
 :root{--navy:#082f59;--blue:#0863ad;--cyan:#28a8e0;--ink:#172b42;--muted:#526478;--surface:#fff;--bg:#f3f7fb;--line:#dce6ef}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
@@ -12,12 +12,12 @@ a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{
 /* HEADER */
 .site-header{background:var(--navy);box-shadow:0 4px 16px #071e351b}
 .navbar{max-width:1200px;margin:auto;padding:16px 24px;display:flex;justify-content:space-between;align-items:center;gap:22px}
-.logo{display:flex;align-items:center;gap:10px;text-decoration:none;color:#fff;white-space:nowrap}
+.logo{display:flex;align-items:center;gap:12px;text-decoration:none;color:#fff;white-space:nowrap}
 
-/* LOGO CIRCULAR FORZADO (recorta el cuadro blanco del PNG) */
+/* LOGO MÁS GRANDE Y CIRCULAR */
 .logo-img{
-  height:44px !important;
-  width:44px !important;
+  height:56px !important;
+  width:56px !important;
   border-radius:50% !important;
   object-fit:cover !important;
   display:block;
@@ -26,8 +26,8 @@ a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{
   transform:scale(1.06);
 }
 
-.logo-text{font-size:1.35rem;font-weight:800;letter-spacing:.04em;line-height:1}
-.logo-text small{display:block;font-size:.62rem;font-weight:500;letter-spacing:0;color:#dceaf6;margin-top:2px}
+.logo-text{font-size:1.55rem;font-weight:800;letter-spacing:.04em;line-height:1.05}
+.logo-text small{display:block;font-size:.7rem;font-weight:500;letter-spacing:0;color:#dceaf6;margin-top:2px}
 .navbar ul{display:flex;flex-direction:row;list-style:none;gap:clamp(9px,2vw,28px);align-items:center;margin:0;padding:0;flex-wrap:nowrap}
 .navbar li{margin:0}
 .navbar a:not(.logo){display:block;text-decoration:none;color:#e8f3ff;font-weight:600;white-space:nowrap;font-size:.95rem;padding:8px 0;border-bottom:2px solid transparent}
@@ -70,9 +70,9 @@ a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{
 footer{padding:26px 18px;text-align:center;background:var(--navy);color:#e2eefa;font-size:.9rem}
 footer p{margin:0}
 
-/* CARRUSEL (más alto en móvil para que NO se corte la foto) */
+/* CARRUSEL */
 .servicios{width:100%}
-.swiper.mySwiper{width:100%;height:440px;border-radius:20px;overflow:hidden;background:#174c76;box-shadow:0 20px 44px #102c4830}
+.swiper.mySwiper{width:100%;height:410px;border-radius:20px;overflow:hidden;background:#174c76;box-shadow:0 20px 44px #102c4830}
 .swiper.mySwiper .swiper-slide{position:relative;display:flex;align-items:center;justify-content:center;overflow:hidden;margin:0;padding:0;background:linear-gradient(135deg,#12446b,#0864ad);isolation:isolate}
 .servicio-img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;filter:brightness(1.22) saturate(1.15) contrast(1.03)}
 .servicio-img[style*="display: none"] + .slide-shade::before{
@@ -83,11 +83,32 @@ footer p{margin:0}
 .slide-copy{position:relative;z-index:2;text-align:center;color:#fff;max-width:750px;padding:38px 50px}
 .slide-copy h2{position:static;transform:none;font-size:clamp(1.65rem,3.7vw,2.7rem);line-height:1.18;margin:0 0 16px;color:#fff;text-shadow:0 2px 14px rgba(0,0,0,.85), 0 0 6px rgba(0,0,0,.75)}
 .slide-copy p{position:static;transform:none;font-size:clamp(1rem,2vw,1.22rem);line-height:1.5;margin:0;color:#f3fbff;text-shadow:0 2px 12px rgba(0,0,0,.85), 0 0 5px rgba(0,0,0,.75)}
-.swiper.mySwiper .swiper-button-next,.swiper.mySwiper .swiper-button-prev{color:#fff;z-index:3;filter:drop-shadow(0 2px 3px #0008)}
+
+/* FLECHAS DEL CARRUSEL: SIN CUADRITO, SOLO FLECHA BLANCA */
+.swiper.mySwiper .swiper-button-next,
+.swiper.mySwiper .swiper-button-prev{
+  color:#fff !important;
+  z-index:5;
+  width:44px;
+  height:44px;
+  background:transparent !important;
+  border:none !important;
+  border-radius:0 !important;
+  box-shadow:none !important;
+  filter:drop-shadow(0 2px 6px rgba(0,0,0,.75));
+}
+.swiper.mySwiper .swiper-button-next::after,
+.swiper.mySwiper .swiper-button-prev::after{
+  font-size:28px !important;
+  font-weight:700;
+}
+.swiper.mySwiper .swiper-button-prev{left:10px}
+.swiper.mySwiper .swiper-button-next{right:10px}
+
 .swiper.mySwiper .swiper-pagination{z-index:3}
 .swiper.mySwiper .swiper-pagination-bullet{background:white;opacity:.55}
 .swiper.mySwiper .swiper-pagination-bullet-active{opacity:1;background:#fff}
-.image-note{text-align:center;color:var(--muted);font-size:.86rem;margin-top:14px}
+.image-note{display:none !important}
 
 .no-swiper .swiper-wrapper{display:grid;grid-template-columns:1fr;gap:16px}
 .no-swiper .swiper-slide{height:320px;border-radius:16px}
@@ -134,29 +155,25 @@ footer p{margin:0}
 @media(max-width:460px){
   .wrap{padding-left:16px;padding-right:16px}
   .navbar{padding:14px 8px}
-  .logo-img{height:40px !important;width:40px !important}
-  .logo-text{font-size:1.15rem}
-  .logo-text small{font-size:.55rem}
+
+  /* Logo grande también en móvil */
+  .logo-img{height:52px !important;width:52px !important}
+  .logo-text{font-size:1.45rem}
+  .logo-text small{font-size:.65rem}
+
   .navbar ul{gap:10px;row-gap:4px}
   .navbar a:not(.logo){font-size:.8rem;padding:5px 0}
-
-  /* Menos aire arriba para que el carrusel suba */
-  .hero .wrap{padding-top:48px;padding-bottom:48px}
-  .hero-home .wrap{padding-top:48px;padding-bottom:52px}
+  .hero .wrap,.hero-home .wrap{padding-top:48px;padding-bottom:52px}
   .section{padding-top:28px;padding-bottom:34px}
-  .section-heading{margin-bottom:18px}
-  .section-heading h2{font-size:1.45rem;margin:6px 0 8px}
-  .section-heading p{font-size:.92rem}
-
-  .swiper.mySwiper{height:400px}
-  .slide-copy{padding:22px 24px}
-  .slide-copy h2{font-size:1.35rem;margin-bottom:8px}
-  .slide-copy p{font-size:.92rem}
-  .swiper.mySwiper .swiper-button-next:after,.swiper.mySwiper .swiper-button-prev:after{font-size:22px}
+  .swiper.mySwiper{height:360px}
+  .slide-copy{padding:22px 30px}
+  .slide-copy h2{font-size:1.4rem;margin-bottom:8px}
+  .slide-copy p{font-size:.94rem}
+  .swiper.mySwiper .swiper-button-next::after,
+  .swiper.mySwiper .swiper-button-prev::after{font-size:24px !important}
   .contacto{padding:22px}
 }
 @media(max-width:360px){
   .navbar ul{gap:8px}
   .navbar a:not(.logo){font-size:.74rem}
 }
-
