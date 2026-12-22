@@ -13,7 +13,8 @@ a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{
 .site-header{background:var(--navy);box-shadow:0 4px 16px #071e351b}
 .navbar{max-width:1200px;margin:auto;padding:16px 24px;display:flex;justify-content:space-between;align-items:center;gap:22px}
 .logo{display:flex;align-items:center;gap:10px;text-decoration:none;color:#fff;white-space:nowrap}
-.logo-img{height:42px;width:auto;display:block;object-fit:contain}
+/* Logo circular: recorta el cuadro blanco del PNG */
+.logo-img{height:44px;width:44px;border-radius:50%;object-fit:cover;display:block;background:#082f59;box-shadow:0 0 0 2px #1c5a94}
 .logo-text{font-size:1.35rem;font-weight:800;letter-spacing:.04em;line-height:1}
 .logo-text small{display:block;font-size:.62rem;font-weight:500;letter-spacing:0;color:#dceaf6;margin-top:2px}
 .navbar ul{display:flex;flex-direction:row;list-style:none;gap:clamp(9px,2vw,28px);align-items:center;margin:0;padding:0;flex-wrap:nowrap}
@@ -58,9 +59,9 @@ a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{
 footer{padding:26px 18px;text-align:center;background:var(--navy);color:#e2eefa;font-size:.9rem}
 footer p{margin:0}
 
-/* CARRUSEL */
+/* CARRUSEL: alto fluido para que NO se corte la foto en móvil */
 .servicios{width:100%}
-.swiper.mySwiper{width:100%;height:410px;border-radius:20px;overflow:hidden;background:#174c76;box-shadow:0 20px 44px #102c4830}
+.swiper.mySwiper{width:100%;height:clamp(380px,52vw,460px);border-radius:20px;overflow:hidden;background:#174c76;box-shadow:0 20px 44px #102c4830}
 .swiper.mySwiper .swiper-slide{position:relative;display:flex;align-items:center;justify-content:center;overflow:hidden;margin:0;padding:0;background:linear-gradient(135deg,#12446b,#0864ad);isolation:isolate}
 .servicio-img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;filter:brightness(1.22) saturate(1.15) contrast(1.03)}
 .servicio-img[style*="display: none"] + .slide-shade::before{
@@ -117,22 +118,22 @@ footer p{margin:0}
   .contact-layout,.about-grid{grid-template-columns:1fr;gap:26px}
   .cards{grid-template-columns:1fr}
   .cta-inner{flex-direction:column;align-items:start}
-  .swiper.mySwiper{height:340px}
+  .swiper.mySwiper{height:clamp(360px,80vw,420px)}
 }
 @media(max-width:460px){
   .wrap{padding-left:16px;padding-right:16px}
   .navbar{padding:14px 8px}
-  .logo-img{height:34px}
+  .logo-img{height:38px;width:38px}
   .logo-text{font-size:1.15rem}
   .logo-text small{font-size:.55rem}
   .navbar ul{gap:10px;row-gap:4px}
   .navbar a:not(.logo){font-size:.8rem;padding:5px 0}
   .hero .wrap,.hero-home .wrap{padding-top:58px;padding-bottom:62px}
   .section{padding-top:42px;padding-bottom:48px}
-  .swiper.mySwiper{height:310px}
-  .slide-copy{padding:30px 38px}
-  .slide-copy h2{font-size:1.5rem;margin-bottom:12px}
-  .slide-copy p{font-size:.96rem}
+  .swiper.mySwiper{height:clamp(360px,92vw,420px)}
+  .slide-copy{padding:26px 30px}
+  .slide-copy h2{font-size:1.45rem;margin-bottom:10px}
+  .slide-copy p{font-size:.95rem}
   .swiper.mySwiper .swiper-button-next:after,.swiper.mySwiper .swiper-button-prev:after{font-size:22px}
   .contacto{padding:22px}
 }
