@@ -95,11 +95,11 @@ footer p{margin:0}
   border:none !important;
   border-radius:0 !important;
   box-shadow:none !important;
-  filter:drop-shadow(0 2px 6px rgba(0,0,0,.75));
+  filter:drop-shadow(0 2px 6px rgba(0,0,0,.85));
 }
-.swiper.mySwiper .swiper-button-next::after,
-.swiper.mySwiper .swiper-button-prev::after{
-  font-size:28px !important;
+.swiper.mySwiper .swiper-button-next:after,
+.swiper.mySwiper .swiper-button-prev:after{
+  font-size:28px;
   font-weight:700;
 }
 .swiper.mySwiper .swiper-button-prev{left:10px}
