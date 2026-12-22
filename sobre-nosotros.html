@@ -2,52 +2,58 @@
 <html lang="es">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Sobre Nosotros - Infors Computación SpA</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#082f59">
+  <meta name="description" content="Conoce Infors Computación SpA y nuestra manera de trabajar.">
+  <title>Sobre nosotros | Infors Computación SpA</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%23082f59'/><text x='50' y='68' font-size='60' font-weight='800' text-anchor='middle' fill='%236ad5ff' font-family='Arial'>I</text></svg>">
   <link rel="stylesheet" href="styles.css">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
 </head>
 <body>
-  <header>
-    <nav class="navbar">
-      <a href="index.html" class="logo">Infors</a>
+  <header class="site-header">
+    <nav class="navbar" aria-label="Menú principal">
+      <a class="logo" href="index.html">INFORS<span> Computación SpA</span></a>
       <ul>
         <li><a href="index.html">Inicio</a></li>
         <li><a href="servicios.html">Servicios</a></li>
+        <li><a href="sobre-nosotros.html" aria-current="page" class="active">Nosotros</a></li>
         <li><a href="contacto.html">Contacto</a></li>
-        <li><a href="sobre-nosotros.html" class="active">Nosotros</a></li>
       </ul>
     </nav>
   </header>
 
-  <section class="hero">
-    <h1>Quiénes Somos</h1>
-    <p>Infors Computación SpA: confianza, innovación y compromiso tecnológico.</p>
-  </section>
+  <main>
+    <section class="hero hero-inner">
+      <div class="wrap">
+        <span class="eyebrow">CONOCE INFORS</span>
+        <h1>Sobre nosotros</h1>
+        <p>Tecnología, servicio cercano y soluciones responsables.</p>
+      </div>
+    </section>
 
-  <section class="nosotros">
-    <div class="nosotros-texto">
-      <h2>Nuestra Identidad</h2>
-      <p>
-        En Infors Computación SpA nos especializamos en brindar soluciones tecnológicas integrales para empresas y personas. 
-        Nuestro equipo combina experiencia en soporte técnico, reciclaje de hardware y desarrollo web, siempre con un enfoque en la eficiencia y la confianza.
-      </p>
-      <h2>Valores Corporativos</h2>
-      <ul>
-        <li><strong>Innovación:</strong> buscamos siempre nuevas formas de mejorar.</li>
-        <li><strong>Confianza:</strong> relaciones transparentes y duraderas con nuestros clientes.</li>
-        <li><strong>Sustentabilidad:</strong> reciclaje y reacondicionamiento de equipos para un futuro responsable.</li>
-      </ul>
-      <h2>Nuestra Misión</h2>
-      <p>
-        Ser el aliado tecnológico de nuestros clientes, ofreciendo servicios confiables y personalizados que potencien sus proyectos.
-      </p>
-    </div>
-  </section>
+    <section class="section wrap">
+      <div class="about-grid">
+        <div>
+          <span class="eyebrow blue">QUIÉNES SOMOS</span>
+          <h2>Tu aliado en tecnología</h2>
+          <p>En Infors Computación SpA ofrecemos servicios para personas y empresas, con foco en resolver necesidades reales: soporte técnico, redes, hosting, adaptación y reacondicionamiento de equipos.</p>
+          <p>Creemos en explicar las soluciones con claridad y buscar alternativas prácticas según cada necesidad.</p>
+          <a class="btn btn-primary" href="contacto.html">Conversemos</a>
+        </div>
+        <div class="about-panel">
+          <h3>Lo que nos mueve</h3>
+          <ul>
+            <li><strong>Atención cercana:</strong> escuchamos y orientamos.</li>
+            <li><strong>Compromiso técnico:</strong> buscamos soluciones útiles y sostenibles.</li>
+            <li><strong>Reutilización responsable:</strong> promovemos el reacondicionamiento y la extensión de la vida útil de los equipos.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
 
   <footer>
-    <p>&copy; 2026 Infors Computación SpA - Todos los derechos reservados</p>
+    <p>© 2026 Infors Computación SpA · Soluciones tecnológicas para personas y empresas</p>
   </footer>
 </body>
 </html>
-
