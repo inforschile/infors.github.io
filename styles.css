@@ -16,8 +16,8 @@ a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{
 
 /* LOGO MÁS GRANDE Y CIRCULAR */
 .logo-img{
-  height:56px !important;
-  width:56px !important;
+  height:52px !important;
+  width:52px !important;
   border-radius:50% !important;
   object-fit:cover !important;
   display:block;
