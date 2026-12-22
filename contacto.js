@@ -4,7 +4,7 @@
   const message = document.getElementById('form-message');
   if (!form || !message) return;
 
-  let enviando = false; // evita doble envío
+  let enviando = false;
 
   form.addEventListener('submit', async (event) => {
     event.preventDefault();
