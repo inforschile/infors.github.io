@@ -129,7 +129,7 @@ footer p{margin:0}
   .contact-layout,.about-grid{grid-template-columns:1fr;gap:26px}
   .cards{grid-template-columns:1fr}
   .cta-inner{flex-direction:column;align-items:start}
-  .swiper.mySwiper{height:460px}
+  .swiper.mySwiper{height:440px}
 }
 @media(max-width:460px){
   .wrap{padding-left:16px;padding-right:16px}
@@ -139,12 +139,19 @@ footer p{margin:0}
   .logo-text small{font-size:.55rem}
   .navbar ul{gap:10px;row-gap:4px}
   .navbar a:not(.logo){font-size:.8rem;padding:5px 0}
-  .hero .wrap,.hero-home .wrap{padding-top:58px;padding-bottom:62px}
-  .section{padding-top:42px;padding-bottom:48px}
-  .swiper.mySwiper{height:420px}
-  .slide-copy{padding:26px 30px}
-  .slide-copy h2{font-size:1.45rem;margin-bottom:10px}
-  .slide-copy p{font-size:.95rem}
+
+  /* Menos aire arriba para que el carrusel suba */
+  .hero .wrap{padding-top:48px;padding-bottom:48px}
+  .hero-home .wrap{padding-top:48px;padding-bottom:52px}
+  .section{padding-top:28px;padding-bottom:34px}
+  .section-heading{margin-bottom:18px}
+  .section-heading h2{font-size:1.45rem;margin:6px 0 8px}
+  .section-heading p{font-size:.92rem}
+
+  .swiper.mySwiper{height:400px}
+  .slide-copy{padding:22px 24px}
+  .slide-copy h2{font-size:1.35rem;margin-bottom:8px}
+  .slide-copy p{font-size:.92rem}
   .swiper.mySwiper .swiper-button-next:after,.swiper.mySwiper .swiper-button-prev:after{font-size:22px}
   .contacto{padding:22px}
 }
@@ -152,3 +159,4 @@ footer p{margin:0}
   .navbar ul{gap:8px}
   .navbar a:not(.logo){font-size:.74rem}
 }
+
