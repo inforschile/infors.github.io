@@ -23,7 +23,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{
   display:block;
   background:var(--navy);
   box-shadow:0 0 0 2px #1c5a94;
-  transform:scale(1.06);
+  transform:scale(1.18);
 }
 
 .logo-text{font-size:1.55rem;font-weight:800;letter-spacing:.04em;line-height:1.05}
