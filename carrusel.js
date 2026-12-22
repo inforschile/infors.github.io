@@ -3,7 +3,7 @@
   const el = document.querySelector('.mySwiper');
   if (!el) return;
 
-  // Si Swiper no cargó (CDN caído o sin internet), aplicar fallback visual
+  // Si Swiper no cargó (CDN caído o sin internet), mostrar fallback
   if (typeof Swiper === 'undefined') {
     el.classList.add('no-swiper');
     console.warn('Swiper no disponible. Se muestra fallback estático.');
