@@ -2,110 +2,102 @@
 <html lang="es">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Servicios - Infors Computación SpA</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#082f59">
+  <meta name="description" content="Nuestros servicios de tecnología y soporte.">
+  <title>Servicios | Infors Computación SpA</title>
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <link rel="preconnect" href="https://images.unsplash.com" crossorigin>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%23082f59'/><text x='50' y='68' font-size='60' font-weight='800' text-anchor='middle' fill='%236ad5ff' font-family='Arial'>I</text></svg>">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
   <link rel="stylesheet" href="styles.css">
-  <!-- Swiper CSS -->
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"/>
 </head>
 <body>
-  <header>
-    <nav class="navbar">
-      <a href="index.html" class="logo">Infors</a>
+  <header class="site-header">
+    <nav class="navbar" aria-label="Menú principal">
+      <a class="logo" href="index.html">INFORS<span> Computación SpA</span></a>
       <ul>
         <li><a href="index.html">Inicio</a></li>
-        <li><a href="servicios.html" class="active">Servicios</a></li>
+        <li><a href="servicios.html" aria-current="page" class="active">Servicios</a></li>
+        <li><a href="sobre-nosotros.html">Nosotros</a></li>
         <li><a href="contacto.html">Contacto</a></li>
       </ul>
     </nav>
   </header>
-
-  <section class="hero">
-    <h1>Nuestros Servicios</h1>
-    <p>Soluciones tecnológicas adaptadas a tus necesidades.</p>
-  </section>
-
-  <!-- Carrusel de servicios con imágenes -->
-  <section class="servicios">
-    <div class="swiper mySwiper">
-      <div class="swiper-wrapper">
-
-        <div class="swiper-slide">
-          <img src="img/mantencion.jpg" alt="Mantención y Up‑grade" class="servicio-img">
-          <h2>Mantención y Up‑grade</h2>
-          <p>Optimización y mejora de equipos computacionales.</p>
-        </div>
-
-        <div class="swiper-slide">
-          <img src="img/soporte.jpg" alt="Soporte Técnico" class="servicio-img">
-          <h2>Soporte Técnico</h2>
-          <p>Asistencia remota y presencial para tus sistemas.</p>
-        </div>
-
-        <div class="swiper-slide">
-          <img src="img/hosting.jpg" alt="Hosting y Dominios" class="servicio-img">
-          <h2>Hosting y Dominios</h2>
-          <p>Planes confiables para tu negocio en línea.</p>
-        </div>
-
-        <div class="swiper-slide">
-          <img src="img/redes.jpg" alt="Redes y Conectividad" class="servicio-img">
-          <h2>Redes y Conectividad</h2>
-          <p>Instalación y configuración de redes seguras.</p>
-        </div>
-
-        <div class="swiper-slide">
-          <img src="img/programas.jpg" alt="Instalación de Software" class="servicio-img">
-          <h2>Instalación de Software</h2>
-          <p>Configuración de sistemas operativos y programas.</p>
-        </div>
-
-        <div class="swiper-slide">
-          <img src="img/servidores.jpg" alt="Servidores y Respaldo" class="servicio-img">
-          <h2>Servidores y Respaldo</h2>
-          <p>Soluciones de almacenamiento y seguridad de datos.</p>
-        </div>
-
-        <div class="swiper-slide">
-          <img src="img/notebook.jpg" alt="Venta de Notebooks Reacondicionados" class="servicio-img">
-          <h2>Venta de Notebooks Reacondicionados</h2>
-          <p>Equipos revisados y garantizados para tu empresa.</p>
-        </div>
-
-        <div class="swiper-slide">
-          <img src="img/mantencion.jpg" alt="Reciclaje de Hardware" class="servicio-img">
-          <h2>Reciclaje de Hardware</h2>
-          <p>Reacondicionamiento y reutilización de equipos.</p>
-        </div>
-
+  <main>
+    <section class="hero hero-inner">
+      <div class="wrap">
+        <span class="eyebrow">NUESTRAS SOLUCIONES</span>
+        <h1>Servicios informáticos</h1>
+        <p>Experiencia técnica a tu servicio, desde el mantenimiento hasta la infraestructura.</p>
       </div>
+    </section>
+    <section class="section wrap">
+      <div class="section-heading">
+        <h2>Explora lo que podemos hacer por ti</h2>
+        <p>Usa las flechas o desliza para descubrir cada servicio.</p>
+      </div>
+      <div class="swiper mySwiper" aria-label="Carrusel de servicios">
+        <div class="swiper-wrapper">
 
-      <!-- Botones de navegación -->
-      <div class="swiper-button-next"></div>
-      <div class="swiper-button-prev"></div>
-      <!-- Paginación -->
-      <div class="swiper-pagination"></div>
-    </div>
-  </section>
+          <article class="swiper-slide">
+            <img class="servicio-img" src="https://images.unsplash.com/photo-1588508065123-287b28e013da?auto=format&fit=crop&w=1200&q=80" alt="Mantención y Up-grade" loading="lazy" onerror="this.style.display='none'">
+            <div class="slide-shade"></div>
+            <div class="slide-copy"><h2>Mantención y Up-grade</h2><p>Optimización y mejora de equipos computacionales.</p></div>
+          </article>
 
-  <footer>
-    <p>&copy; 2026 Infors Computación SpA - Todos los derechos reservados</p>
-  </footer>
+          <article class="swiper-slide">
+            <img class="servicio-img" src="https://images.unsplash.com/photo-1553413077-190dd305871c?auto=format&fit=crop&w=1200&q=80" alt="Soporte técnico" loading="lazy" onerror="this.style.display='none'">
+            <div class="slide-shade"></div>
+            <div class="slide-copy"><h2>Soporte técnico</h2><p>Asistencia remota y presencial para tus sistemas.</p></div>
+          </article>
 
-  <!-- Swiper JS -->
+          <article class="swiper-slide">
+            <img class="servicio-img" src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=1200&q=80" alt="Hosting y dominios" loading="lazy" onerror="this.style.display='none'">
+            <div class="slide-shade"></div>
+            <div class="slide-copy"><h2>Hosting y dominios</h2><p>Soluciones para tu presencia en línea.</p></div>
+          </article>
+
+          <article class="swiper-slide">
+            <img class="servicio-img" src="https://images.unsplash.com/photo-1544197150-b99a580bb7a8?auto=format&fit=crop&w=1200&q=80" alt="Redes y conectividad" loading="lazy" onerror="this.style.display='none'">
+            <div class="slide-shade"></div>
+            <div class="slide-copy"><h2>Redes y conectividad</h2><p>Instalación y configuración de redes.</p></div>
+          </article>
+
+          <article class="swiper-slide">
+            <img class="servicio-img" src="https://images.unsplash.com/photo-1461749280684-dccba630e2f6?auto=format&fit=crop&w=1200&q=80" alt="Instalación de software" loading="lazy" onerror="this.style.display='none'">
+            <div class="slide-shade"></div>
+            <div class="slide-copy"><h2>Instalación de software</h2><p>Configuración de sistemas y programas.</p></div>
+          </article>
+
+          <article class="swiper-slide">
+            <img class="servicio-img" src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=1200&q=80" alt="Servidores y respaldo" loading="lazy" onerror="this.style.display='none'">
+            <div class="slide-shade"></div>
+            <div class="slide-copy"><h2>Servidores y respaldo</h2><p>Almacenamiento y protección de datos.</p></div>
+          </article>
+
+          <article class="swiper-slide">
+            <img class="servicio-img" src="https://images.unsplash.com/photo-1496181133206-80ce9b88a853?auto=format&fit=crop&w=1200&q=80" alt="Notebooks reacondicionados" loading="lazy" onerror="this.style.display='none'">
+            <div class="slide-shade"></div>
+            <div class="slide-copy"><h2>Notebooks reacondicionados</h2><p>Equipos revisados para nuevas oportunidades.</p></div>
+          </article>
+
+          <article class="swiper-slide">
+            <img class="servicio-img" src="https://images.unsplash.com/photo-1532996122724-e3c354a0b15b?auto=format&fit=crop&w=1200&q=80" alt="Reciclaje de hardware" loading="lazy" onerror="this.style.display='none'">
+            <div class="slide-shade"></div>
+            <div class="slide-copy"><h2>Reciclaje de hardware</h2><p>Reutilización responsable de equipos.</p></div>
+          </article>
+
+        </div>
+        <div class="swiper-pagination"></div>
+        <button class="swiper-button-prev" type="button" aria-label="Servicio anterior"></button>
+        <button class="swiper-button-next" type="button" aria-label="Servicio siguiente"></button>
+      </div>
+      <p class="image-note">Imágenes de referencia (Unsplash). Reemplázalas por tus fotos reales en <strong>img/</strong> cuando las tengas.</p>
+    </section>
+  </main>
+  <footer><p>© 2026 Infors Computación SpA · Soluciones tecnológicas para personas y empresas</p></footer>
   <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
-  <script>
-    var swiper = new Swiper(".mySwiper", {
-      loop: true,
-      pagination: {
-        el: ".swiper-pagination",
-        clickable: true,
-      },
-      navigation: {
-        nextEl: ".swiper-button-next",
-        prevEl: ".swiper-button-prev",
-      },
-    });
-  </script>
+  <script src="carrusel.js"></script>
 </body>
 </html>
