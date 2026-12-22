@@ -2,32 +2,77 @@
 <html lang="es">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Infors Computación SpA</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#082f59">
+  <meta name="description" content="Soporte técnico, hosting, redes y reacondicionamiento de equipos.">
+  <title>Inicio | Infors Computación SpA</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%23082f59'/><text x='50' y='68' font-size='60' font-weight='800' text-anchor='middle' fill='%236ad5ff' font-family='Arial'>I</text></svg>">
   <link rel="stylesheet" href="styles.css">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
 </head>
-<header>
-  <nav class="navbar">
-    <a href="index.html" class="logo">
-      <img src="img/logo.png" alt="Infors Computación Spa" height="40">
-    </a>
-    <ul>
-      <li><a href="index.html" class="active">Inicio</a></li>
-      <li><a href="servicios.html">Servicios</a></li>
-      <li><a href="contacto.html">Contacto</a></li>
-    </ul>
-  </nav>
-</header>
+<body>
+  <header class="site-header">
+    <nav class="navbar" aria-label="Menú principal">
+      <a class="logo" href="index.html">INFORS<span> Computación SpA</span></a>
+      <ul>
+        <li><a href="index.html" aria-current="page" class="active">Inicio</a></li>
+        <li><a href="servicios.html">Servicios</a></li>
+        <li><a href="sobre-nosotros.html">Nosotros</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
 
-  <section id="inicio" class="hero">
-    <h1>Bienvenido a Infors Computación Spa</h1>
-    <p>Soluciones tecnológicas confiables para tu empresa.</p>
-    <a href="servicios.html" class="btn">Ver Servicios</a>
-  </section>
+  <main>
+    <section class="hero hero-home">
+      <div class="wrap">
+        <span class="eyebrow">TECNOLOGÍA QUE RESUELVE</span>
+        <h1>Soluciones informáticas para seguir avanzando</h1>
+        <p>Soporte técnico, infraestructura, hosting y reacondicionamiento de equipos para personas y empresas.</p>
+        <div class="actions">
+          <a class="btn btn-light" href="servicios.html">Conoce nuestros servicios</a>
+          <a class="btn btn-outline" href="contacto.html">Contáctanos</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section wrap">
+      <div class="section-heading">
+        <span class="eyebrow blue">QUÉ HACEMOS</span>
+        <h2>Servicios que se adaptan a tus necesidades</h2>
+        <p>Atención práctica para el día a día de tus equipos y proyectos tecnológicos.</p>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <div class="card-icon">🛠️</div>
+          <h3>Soporte y mantención</h3>
+          <p>Diagnóstico, reparación y optimización de computadores.</p>
+        </article>
+        <article class="card">
+          <div class="card-icon">☁️</div>
+          <h3>Hosting y dominios</h3>
+          <p>Soluciones para mantener tu negocio conectado.</p>
+        </article>
+        <article class="card">
+          <div class="card-icon">♻️</div>
+          <h3>Reacondicionamiento</h3>
+          <p>Extendemos la vida útil de equipos computacionales.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="cta">
+      <div class="wrap cta-inner">
+        <div>
+          <h2>¿Necesitas apoyo tecnológico?</h2>
+          <p>Cuéntanos qué necesitas y buscaremos una solución.</p>
+        </div>
+        <a class="btn btn-light" href="contacto.html">Escríbenos</a>
+      </div>
+    </section>
+  </main>
 
   <footer>
-    <p>&copy; 2026 Infors Computación SpA - Todos los derechos reservados</p>
+    <p>© 2026 Infors Computación SpA · Soluciones tecnológicas para personas y empresas</p>
   </footer>
 </body>
 </html>
