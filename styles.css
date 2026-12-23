@@ -71,6 +71,21 @@ footer{padding:26px 18px;text-align:center;background:var(--navy);color:#e2eefa;
 footer p{margin:0}
 .footer-contact{display:none}
 
+/* BOTÓN FLOTANTE WHATSAPP */
+.whatsapp-float{
+  position:fixed;right:18px;bottom:18px;z-index:90;
+  right:max(18px,env(safe-area-inset-right));bottom:max(18px,env(safe-area-inset-bottom));
+  width:54px;height:54px;border-radius:50%;
+  display:flex;align-items:center;justify-content:center;
+  background:#1fa855;color:#fff;text-decoration:none;
+  box-shadow:0 8px 22px rgba(7,60,35,.28);
+  transition:transform .2s ease,box-shadow .2s ease,background .2s ease;
+  -webkit-tap-highlight-color:transparent
+}
+.whatsapp-float svg{width:28px;height:28px;display:block}
+.whatsapp-float:hover{background:#178a45;transform:translateY(-2px);box-shadow:0 12px 26px rgba(7,60,35,.34)}
+.whatsapp-float:active{transform:translateY(0)}
+
 /* CARRUSEL */
 .servicios{width:100%}
 .swiper.mySwiper{width:100%;height:410px;border-radius:20px;overflow:hidden;background:#174c76;box-shadow:0 20px 44px #102c4830}
@@ -219,6 +234,10 @@ footer p{margin:0}
   .navbar ul{gap:8px}
   .navbar a:not(.logo){font-size:.74rem}
 }
+@media(max-width:1024px){
+  /* Espacio inferior para que el botón flotante no tape el texto del footer */
+  footer{padding-bottom:84px}
+}
 
 /* =========================================================
    ESCRITORIO (> 1024px) · Apariencia corporativa
@@ -316,6 +335,10 @@ footer p{margin:0}
   .cta p{font-size:.96rem;margin-top:2px}
   .cta .btn{padding:11px 24px;border-radius:8px;transition:background .2s,transform .2s}
   .cta .btn:hover{background:#0a3d70}
+
+  /* BOTÓN FLOTANTE WHATSAPP (escritorio) */
+  .whatsapp-float{right:28px;bottom:28px;width:58px;height:58px}
+  .whatsapp-float svg{width:30px;height:30px}
 
   /* FOOTER · alineado al contenedor de 1200px */
   footer{padding:0;font-size:.82rem;letter-spacing:.01em}
@@ -428,4 +451,9 @@ footer p{margin:0}
   }
   .home-contact .contact-form button:hover{background:#05467d;transform:translateY(-1px)}
   .home-contact #form-message{font-size:.88rem;margin-top:8px}
+}
+
+/* Reserva espacio a la derecha del footer en escritorios angostos para que el botón flotante no tape el contacto */
+@media(min-width:1025px) and (max-width:1400px){
+  .footer-inner{padding-right:96px}
 }
