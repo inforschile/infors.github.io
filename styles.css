@@ -6,6 +6,7 @@ body{margin:0;font:16px/1.65 "Segoe UI",Arial,sans-serif;color:var(--ink);backgr
 a{color:inherit}
 button,input,textarea{font:inherit}
 button,a{-webkit-tap-highlight-color:transparent}
+.nowrap{white-space:nowrap}
 a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid #4db9f4;outline-offset:3px}
 .wrap{max-width:1200px;margin:0 auto;padding:0 24px}
 
@@ -290,6 +291,8 @@ footer p{margin:0}
     display:grid !important;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;
     transform:none !important;width:auto !important;height:auto !important
   }
+  /* Con 10 tarjetas, la última queda centrada en la columna media de la fila final */
+  .swiper.mySwiper .swiper-wrapper > .swiper-slide:nth-child(10){grid-column:2}
   .swiper.mySwiper .swiper-slide{
     width:auto !important;height:230px;margin:0 !important;border-radius:14px;
     align-items:flex-end;justify-content:flex-start;overflow:hidden;
