@@ -11,7 +11,8 @@ a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{
 .wrap{max-width:1200px;margin:0 auto;padding:0 24px}
 
 /* HEADER */
-.site-header{background:var(--navy);box-shadow:0 4px 16px #071e351b}
+/* Barra de navegación fija (sticky) en todas las páginas */
+.site-header{position:sticky;top:0;z-index:1000;background:var(--navy);box-shadow:0 4px 16px rgba(7,30,53,.28)}
 .navbar{max-width:1200px;margin:auto;padding:16px 24px;display:flex;justify-content:space-between;align-items:center;gap:22px}
 .logo{display:flex;align-items:center;gap:12px;text-decoration:none;color:#fff;white-space:nowrap}
 
@@ -203,7 +204,7 @@ footer p{margin:0}
 
 /* RESPONSIVO */
 @media(max-width:800px){
-  .navbar{flex-direction:column;gap:8px}
+  .navbar{flex-direction:column;gap:4px;padding-top:10px;padding-bottom:10px}
   .navbar ul{justify-content:center;gap:clamp(10px,4vw,26px);flex-wrap:wrap;row-gap:4px}
   .contact-layout,.about-grid{grid-template-columns:1fr;gap:26px}
   .cards{grid-template-columns:1fr}
@@ -212,15 +213,15 @@ footer p{margin:0}
 }
 @media(max-width:460px){
   .wrap{padding-left:16px;padding-right:16px}
-  .navbar{padding:14px 8px}
+  .navbar{padding:8px 8px}
 
-  /* Logo grande también en móvil */
-  .logo-img{height:52px !important;width:52px !important}
+  /* Logo protagonista pero con barra fija compacta en móvil */
+  .logo-img{height:48px !important;width:48px !important}
   .logo-text{font-size:1.45rem}
   .logo-text small{font-size:.65rem}
 
   .navbar ul{gap:10px;row-gap:4px}
-  .navbar a:not(.logo){font-size:.8rem;padding:5px 0}
+  .navbar a:not(.logo){font-size:.8rem;padding:3px 0}
   .hero .wrap,.hero-home .wrap{padding-top:48px;padding-bottom:52px}
   .section{padding-top:28px;padding-bottom:34px}
   .swiper.mySwiper{height:360px}
@@ -249,7 +250,7 @@ footer p{margin:0}
 
   /* CONTENEDOR CENTRADO 1200px */
   .wrap{max-width:1200px;padding-left:32px;padding-right:32px}
-  .navbar{max-width:1200px;padding:18px 32px}
+  .navbar{max-width:1200px;padding:14px 32px}
   .navbar a:not(.logo){font-size:.98rem;padding:10px 2px;transition:color .2s,border-color .2s}
   .navbar a:not(.logo):hover{border-bottom-color:#6ad5ff}
   .logo-img{height:44px !important;width:44px !important}
